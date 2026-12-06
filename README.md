@@ -47,6 +47,7 @@
 | [0011-container-with-most-water](https://github.com/Rajmandal11/leetcode/tree/master/0011-container-with-most-water) |
 | [0016-3sum-closest](https://github.com/Rajmandal11/leetcode/tree/master/0016-3sum-closest) |
 | [0066-plus-one](https://github.com/Rajmandal11/leetcode/tree/master/0066-plus-one) |
+| [0078-subsets](https://github.com/Rajmandal11/leetcode/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/Rajmandal11/leetcode/tree/master/0136-single-number) |
 | [0179-largest-number](https://github.com/Rajmandal11/leetcode/tree/master/0179-largest-number) |
 | [0204-count-primes](https://github.com/Rajmandal11/leetcode/tree/master/0204-count-primes) |
@@ -154,6 +155,7 @@
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/Rajmandal11/leetcode/tree/master/0067-add-binary) |
+| [0078-subsets](https://github.com/Rajmandal11/leetcode/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/Rajmandal11/leetcode/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/Rajmandal11/leetcode/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/Rajmandal11/leetcode/tree/master/0389-find-the-difference) |
@@ -226,6 +228,7 @@
 ## Backtracking
 |  |
 | ------- |
+| [0078-subsets](https://github.com/Rajmandal11/leetcode/tree/master/0078-subsets) |
 | [0494-target-sum](https://github.com/Rajmandal11/leetcode/tree/master/0494-target-sum) |
 ## Knapsack Problem
 |  |
