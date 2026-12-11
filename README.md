@@ -26,6 +26,7 @@
 | [1668-maximum-repeating-substring](https://github.com/Rajmandal11/leetcode/tree/master/1668-maximum-repeating-substring) |
 | [1768-merge-strings-alternately](https://github.com/Rajmandal11/leetcode/tree/master/1768-merge-strings-alternately) |
 | [3794-reverse-string-prefix](https://github.com/Rajmandal11/leetcode/tree/master/3794-reverse-string-prefix) |
+| [3983-subsequence-after-one-replacement](https://github.com/Rajmandal11/leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -87,6 +88,7 @@
 | [0541-reverse-string-ii](https://github.com/Rajmandal11/leetcode/tree/master/0541-reverse-string-ii) |
 | [1768-merge-strings-alternately](https://github.com/Rajmandal11/leetcode/tree/master/1768-merge-strings-alternately) |
 | [3794-reverse-string-prefix](https://github.com/Rajmandal11/leetcode/tree/master/3794-reverse-string-prefix) |
+| [3983-subsequence-after-one-replacement](https://github.com/Rajmandal11/leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Hash Table
 |  |
 | ------- |
