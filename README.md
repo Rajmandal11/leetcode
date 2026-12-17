@@ -31,6 +31,7 @@
 |  |
 | ------- |
 | [0010-regular-expression-matching](https://github.com/Rajmandal11/leetcode/tree/master/0010-regular-expression-matching) |
+| [0042-trapping-rain-water](https://github.com/Rajmandal11/leetcode/tree/master/0042-trapping-rain-water) |
 | [0096-unique-binary-search-trees](https://github.com/Rajmandal11/leetcode/tree/master/0096-unique-binary-search-trees) |
 | [0233-number-of-digit-one](https://github.com/Rajmandal11/leetcode/tree/master/0233-number-of-digit-one) |
 | [0494-target-sum](https://github.com/Rajmandal11/leetcode/tree/master/0494-target-sum) |
@@ -48,6 +49,7 @@
 | [0011-container-with-most-water](https://github.com/Rajmandal11/leetcode/tree/master/0011-container-with-most-water) |
 | [0016-3sum-closest](https://github.com/Rajmandal11/leetcode/tree/master/0016-3sum-closest) |
 | [0041-first-missing-positive](https://github.com/Rajmandal11/leetcode/tree/master/0041-first-missing-positive) |
+| [0042-trapping-rain-water](https://github.com/Rajmandal11/leetcode/tree/master/0042-trapping-rain-water) |
 | [0066-plus-one](https://github.com/Rajmandal11/leetcode/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/Rajmandal11/leetcode/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/Rajmandal11/leetcode/tree/master/0136-single-number) |
@@ -82,6 +84,7 @@
 | [0011-container-with-most-water](https://github.com/Rajmandal11/leetcode/tree/master/0011-container-with-most-water) |
 | [0016-3sum-closest](https://github.com/Rajmandal11/leetcode/tree/master/0016-3sum-closest) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Rajmandal11/leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0042-trapping-rain-water](https://github.com/Rajmandal11/leetcode/tree/master/0042-trapping-rain-water) |
 | [0148-sort-list](https://github.com/Rajmandal11/leetcode/tree/master/0148-sort-list) |
 | [0283-move-zeroes](https://github.com/Rajmandal11/leetcode/tree/master/0283-move-zeroes) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Rajmandal11/leetcode/tree/master/0345-reverse-vowels-of-a-string) |
@@ -249,6 +252,7 @@
 ## Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/Rajmandal11/leetcode/tree/master/0042-trapping-rain-water) |
 | [0224-basic-calculator](https://github.com/Rajmandal11/leetcode/tree/master/0224-basic-calculator) |
 ## Divide and Conquer
 |  |
@@ -266,4 +270,8 @@
 |  |
 | ------- |
 | [0220-contains-duplicate-iii](https://github.com/Rajmandal11/leetcode/tree/master/0220-contains-duplicate-iii) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/Rajmandal11/leetcode/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
