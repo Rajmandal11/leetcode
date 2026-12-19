@@ -60,6 +60,7 @@
 | [0238-product-of-array-except-self](https://github.com/Rajmandal11/leetcode/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/Rajmandal11/leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Rajmandal11/leetcode/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/Rajmandal11/leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0494-target-sum](https://github.com/Rajmandal11/leetcode/tree/master/0494-target-sum) |
 | [0605-can-place-flowers](https://github.com/Rajmandal11/leetcode/tree/master/0605-can-place-flowers) |
 | [0643-maximum-average-subarray-i](https://github.com/Rajmandal11/leetcode/tree/master/0643-maximum-average-subarray-i) |
@@ -87,6 +88,7 @@
 | [0042-trapping-rain-water](https://github.com/Rajmandal11/leetcode/tree/master/0042-trapping-rain-water) |
 | [0148-sort-list](https://github.com/Rajmandal11/leetcode/tree/master/0148-sort-list) |
 | [0283-move-zeroes](https://github.com/Rajmandal11/leetcode/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/Rajmandal11/leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Rajmandal11/leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0443-string-compression](https://github.com/Rajmandal11/leetcode/tree/master/0443-string-compression) |
 | [0541-reverse-string-ii](https://github.com/Rajmandal11/leetcode/tree/master/0541-reverse-string-ii) |
@@ -165,6 +167,7 @@
 | [0078-subsets](https://github.com/Rajmandal11/leetcode/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/Rajmandal11/leetcode/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/Rajmandal11/leetcode/tree/master/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/Rajmandal11/leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0389-find-the-difference](https://github.com/Rajmandal11/leetcode/tree/master/0389-find-the-difference) |
 ## Simulation
 |  |
@@ -196,6 +199,7 @@
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Rajmandal11/leetcode/tree/master/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/Rajmandal11/leetcode/tree/master/0287-find-the-duplicate-number) |
 | [1004-max-consecutive-ones-iii](https://github.com/Rajmandal11/leetcode/tree/master/1004-max-consecutive-ones-iii) |
 ## Z Algorithm
 |  |
@@ -274,4 +278,12 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Rajmandal11/leetcode/tree/master/0042-trapping-rain-water) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/Rajmandal11/leetcode/tree/master/0287-find-the-duplicate-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/Rajmandal11/leetcode/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
