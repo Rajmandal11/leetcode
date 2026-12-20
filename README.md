@@ -48,6 +48,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/Rajmandal11/leetcode/tree/master/0011-container-with-most-water) |
 | [0016-3sum-closest](https://github.com/Rajmandal11/leetcode/tree/master/0016-3sum-closest) |
+| [0036-valid-sudoku](https://github.com/Rajmandal11/leetcode/tree/master/0036-valid-sudoku) |
 | [0041-first-missing-positive](https://github.com/Rajmandal11/leetcode/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/Rajmandal11/leetcode/tree/master/0042-trapping-rain-water) |
 | [0066-plus-one](https://github.com/Rajmandal11/leetcode/tree/master/0066-plus-one) |
@@ -101,6 +102,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/Rajmandal11/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/Rajmandal11/leetcode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Rajmandal11/leetcode/tree/master/0013-roman-to-integer) |
+| [0036-valid-sudoku](https://github.com/Rajmandal11/leetcode/tree/master/0036-valid-sudoku) |
 | [0041-first-missing-positive](https://github.com/Rajmandal11/leetcode/tree/master/0041-first-missing-positive) |
 | [0217-contains-duplicate](https://github.com/Rajmandal11/leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Rajmandal11/leetcode/tree/master/0268-missing-number) |
@@ -286,4 +288,8 @@
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/Rajmandal11/leetcode/tree/master/0287-find-the-duplicate-number) |
+## Matrix
+|  |
+| ------- |
+| [0036-valid-sudoku](https://github.com/Rajmandal11/leetcode/tree/master/0036-valid-sudoku) |
 <!---LeetCode Topics End-->
