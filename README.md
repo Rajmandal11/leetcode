@@ -8,6 +8,7 @@
 | [0010-regular-expression-matching](https://github.com/Rajmandal11/leetcode/tree/master/0010-regular-expression-matching) |
 | [0012-integer-to-roman](https://github.com/Rajmandal11/leetcode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Rajmandal11/leetcode/tree/master/0013-roman-to-integer) |
+| [0020-valid-parentheses](https://github.com/Rajmandal11/leetcode/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Rajmandal11/leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0038-count-and-say](https://github.com/Rajmandal11/leetcode/tree/master/0038-count-and-say) |
 | [0065-valid-number](https://github.com/Rajmandal11/leetcode/tree/master/0065-valid-number) |
@@ -258,6 +259,7 @@
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Rajmandal11/leetcode/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Rajmandal11/leetcode/tree/master/0042-trapping-rain-water) |
 | [0224-basic-calculator](https://github.com/Rajmandal11/leetcode/tree/master/0224-basic-calculator) |
 ## Divide and Conquer
@@ -292,4 +294,8 @@
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/Rajmandal11/leetcode/tree/master/0036-valid-sudoku) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Rajmandal11/leetcode/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
