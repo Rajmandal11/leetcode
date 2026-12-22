@@ -13,6 +13,7 @@
 | [0038-count-and-say](https://github.com/Rajmandal11/leetcode/tree/master/0038-count-and-say) |
 | [0065-valid-number](https://github.com/Rajmandal11/leetcode/tree/master/0065-valid-number) |
 | [0067-add-binary](https://github.com/Rajmandal11/leetcode/tree/master/0067-add-binary) |
+| [0139-word-break](https://github.com/Rajmandal11/leetcode/tree/master/0139-word-break) |
 | [0171-excel-sheet-column-number](https://github.com/Rajmandal11/leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0179-largest-number](https://github.com/Rajmandal11/leetcode/tree/master/0179-largest-number) |
 | [0224-basic-calculator](https://github.com/Rajmandal11/leetcode/tree/master/0224-basic-calculator) |
@@ -34,6 +35,7 @@
 | [0010-regular-expression-matching](https://github.com/Rajmandal11/leetcode/tree/master/0010-regular-expression-matching) |
 | [0042-trapping-rain-water](https://github.com/Rajmandal11/leetcode/tree/master/0042-trapping-rain-water) |
 | [0096-unique-binary-search-trees](https://github.com/Rajmandal11/leetcode/tree/master/0096-unique-binary-search-trees) |
+| [0139-word-break](https://github.com/Rajmandal11/leetcode/tree/master/0139-word-break) |
 | [0233-number-of-digit-one](https://github.com/Rajmandal11/leetcode/tree/master/0233-number-of-digit-one) |
 | [0494-target-sum](https://github.com/Rajmandal11/leetcode/tree/master/0494-target-sum) |
 | [1668-maximum-repeating-substring](https://github.com/Rajmandal11/leetcode/tree/master/1668-maximum-repeating-substring) |
@@ -55,6 +57,7 @@
 | [0066-plus-one](https://github.com/Rajmandal11/leetcode/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/Rajmandal11/leetcode/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/Rajmandal11/leetcode/tree/master/0136-single-number) |
+| [0139-word-break](https://github.com/Rajmandal11/leetcode/tree/master/0139-word-break) |
 | [0179-largest-number](https://github.com/Rajmandal11/leetcode/tree/master/0179-largest-number) |
 | [0204-count-primes](https://github.com/Rajmandal11/leetcode/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/Rajmandal11/leetcode/tree/master/0217-contains-duplicate) |
@@ -105,6 +108,7 @@
 | [0013-roman-to-integer](https://github.com/Rajmandal11/leetcode/tree/master/0013-roman-to-integer) |
 | [0036-valid-sudoku](https://github.com/Rajmandal11/leetcode/tree/master/0036-valid-sudoku) |
 | [0041-first-missing-positive](https://github.com/Rajmandal11/leetcode/tree/master/0041-first-missing-positive) |
+| [0139-word-break](https://github.com/Rajmandal11/leetcode/tree/master/0139-word-break) |
 | [0217-contains-duplicate](https://github.com/Rajmandal11/leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Rajmandal11/leetcode/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/Rajmandal11/leetcode/tree/master/0389-find-the-difference) |
@@ -298,4 +302,16 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Rajmandal11/leetcode/tree/master/0020-valid-parentheses) |
+## Trie
+|  |
+| ------- |
+| [0139-word-break](https://github.com/Rajmandal11/leetcode/tree/master/0139-word-break) |
+## Memoization
+|  |
+| ------- |
+| [0139-word-break](https://github.com/Rajmandal11/leetcode/tree/master/0139-word-break) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/Rajmandal11/leetcode/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
