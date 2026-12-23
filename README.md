@@ -27,6 +27,7 @@
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Rajmandal11/leetcode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1668-maximum-repeating-substring](https://github.com/Rajmandal11/leetcode/tree/master/1668-maximum-repeating-substring) |
 | [1768-merge-strings-alternately](https://github.com/Rajmandal11/leetcode/tree/master/1768-merge-strings-alternately) |
+| [2262-total-appeal-of-a-string](https://github.com/Rajmandal11/leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [3794-reverse-string-prefix](https://github.com/Rajmandal11/leetcode/tree/master/3794-reverse-string-prefix) |
 | [3983-subsequence-after-one-replacement](https://github.com/Rajmandal11/leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
@@ -39,6 +40,7 @@
 | [0233-number-of-digit-one](https://github.com/Rajmandal11/leetcode/tree/master/0233-number-of-digit-one) |
 | [0494-target-sum](https://github.com/Rajmandal11/leetcode/tree/master/0494-target-sum) |
 | [1668-maximum-repeating-substring](https://github.com/Rajmandal11/leetcode/tree/master/1668-maximum-repeating-substring) |
+| [2262-total-appeal-of-a-string](https://github.com/Rajmandal11/leetcode/tree/master/2262-total-appeal-of-a-string) |
 ## Recursion
 |  |
 | ------- |
@@ -116,6 +118,7 @@
 | [0438-find-all-anagrams-in-a-string](https://github.com/Rajmandal11/leetcode/tree/master/0438-find-all-anagrams-in-a-string) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Rajmandal11/leetcode/tree/master/1248-count-number-of-nice-subarrays) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Rajmandal11/leetcode/tree/master/2215-find-the-difference-of-two-arrays) |
+| [2262-total-appeal-of-a-string](https://github.com/Rajmandal11/leetcode/tree/master/2262-total-appeal-of-a-string) |
 ## Linked List
 |  |
 | ------- |
