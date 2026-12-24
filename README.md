@@ -140,6 +140,7 @@
 | [0233-number-of-digit-one](https://github.com/Rajmandal11/leetcode/tree/master/0233-number-of-digit-one) |
 | [0258-add-digits](https://github.com/Rajmandal11/leetcode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/Rajmandal11/leetcode/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/Rajmandal11/leetcode/tree/master/0319-bulb-switcher) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Rajmandal11/leetcode/tree/master/1248-count-number-of-nice-subarrays) |
 ## Tree
 |  |
@@ -317,4 +318,8 @@
 |  |
 | ------- |
 | [0139-word-break](https://github.com/Rajmandal11/leetcode/tree/master/0139-word-break) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Rajmandal11/leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
