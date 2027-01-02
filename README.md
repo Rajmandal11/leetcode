@@ -31,6 +31,7 @@
 | [1796-second-largest-digit-in-a-string](https://github.com/Rajmandal11/leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [2262-total-appeal-of-a-string](https://github.com/Rajmandal11/leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [3794-reverse-string-prefix](https://github.com/Rajmandal11/leetcode/tree/master/3794-reverse-string-prefix) |
+| [3894-traffic-signal-color](https://github.com/Rajmandal11/leetcode/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/Rajmandal11/leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
@@ -145,6 +146,7 @@
 | [0268-missing-number](https://github.com/Rajmandal11/leetcode/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/Rajmandal11/leetcode/tree/master/0319-bulb-switcher) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Rajmandal11/leetcode/tree/master/1248-count-number-of-nice-subarrays) |
+| [3894-traffic-signal-color](https://github.com/Rajmandal11/leetcode/tree/master/3894-traffic-signal-color) |
 ## Tree
 |  |
 | ------- |
@@ -188,6 +190,7 @@
 | ------- |
 | [0067-add-binary](https://github.com/Rajmandal11/leetcode/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/Rajmandal11/leetcode/tree/master/0258-add-digits) |
+| [3894-traffic-signal-color](https://github.com/Rajmandal11/leetcode/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
